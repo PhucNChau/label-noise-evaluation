@@ -2,6 +2,9 @@
 
 An experimental study investigating how different types and levels of label noise affect the performance of machine learning classification models across tabular and image datasets.
 
+Please cite at:
+P. Chau, “Impact of label noise on classification model performance,” Zenodo, Dec. 2026. doi: 10.5281/ZENODO.25200929.
+
 ## Overview
 
 Label noise occurs when class labels in a dataset are incorrect or unreliable. It can arise from human annotation errors, automated labeling systems, or limitations in data collection. Since supervised learning algorithms rely on labeled training data, incorrect labels can affect model training and predictive performance.
